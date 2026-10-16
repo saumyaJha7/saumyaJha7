@@ -1,80 +1,110 @@
-# Hey <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> I'm Saumya Jha
 
-- Problem Solver
-- Building real-world projects and solving problems
+# Hey, I'm Saumya Jha 👋
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=F78C6C&center=true&vCenter=true&width=600&lines=Curious+Engineer;First+Principles+Thinker;Backend+Developer;Thinking+in+Systems;Always+Learning+New+Things"/>
-</p>
+I'm a developer who enjoys building real-world applications and understanding how software systems work under the hood.
+
+Currently exploring **backend engineering, cloud infrastructure, and AI-powered applications**. I enjoy learning through building and approaching problems from first principles.
 
 ---
 
 ## About Me
 
-- Currently learning **Backend , Cloud**
-- Have deep interest in **Gen AI , Mobile dev** as well
-- I enjoy understanding systems from the ground up
-- 📫 How to reach me **saumyajha.error@gmail.com**
+- Exploring backend development, databases, and system design.
+- Interested in Generative AI, mobile development, and cloud technologies.
+- Enjoy connecting individual concepts to understand how complete systems work.
+- Always learning, experimenting, and building.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-<h3 align="center">🎨 Frontend</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,redux" />
+**Frontend & Mobile**
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,expo,tailwind,redux" alt="React, Next.js, Expo, Tailwind CSS, Redux" />
 </p>
 
-<h3 align="center">🧠 Backend</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nextjs,postman&theme=dark" />
+**Backend & APIs**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postman" alt="Node.js, Express, Postman" />
 </p>
 
-<h3 align="center">🗄️ Database</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,sqlite,postgres,prisma" />
+**Databases**
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,prisma,supabase" alt="PostgreSQL, MongoDB, SQLite, Prisma, Supabase" />
 </p>
 
-<h3 align="center">⚙️ Deployment</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,aws,vercel" />
+**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp" alt="JavaScript, TypeScript, Python, C++" />
 </p>
 
-<h3 align="center">Languages</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp" />
+**Cloud & Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,aws,vercel,git,github" alt="Docker, AWS, Vercel, Git, GitHub" />
 </p>
 
 ---
 
-## 🔥 Featured Projects
+## Featured Projects
 
-### 🌐 Project 1 – TweetTube
+### 1. [LeetLab](https://github.com/saumyaJha7/LeetLab)
 
-🔗 https://github.com/saumyajha7/tweetTube
+**A LeetCode-inspired mobile application for practicing coding problems.**
 
-- It is a complete backend for a video + tweet sharing platform , including scalable auth , clean folder structure and robust systems.
+LeetLab lets users browse programming problems, read problem statements, write code in the app, and submit solutions for evaluation against hidden test cases.
 
----
+- Browse problems and explore their descriptions, examples, hints, and constraints.
+- Write and submit solutions in JavaScript, Python, and Java.
+- Receive verdicts such as Accepted, Wrong Answer, or Error.
+- Authenticate with Google and manage a personal profile.
 
-### 📱 Project 2 – CLI Expense Tracker
+**Tech:** Expo, React Native, TypeScript, Supabase, PostgreSQL, CodeBox
 
-🔗 https://github.com/saumyajha7/Expense_Tracker_v1
-
-- A simple Python + Notion web app to track daily expenses and maintain a monthly total with proper categorisation and monthly summary with insights.
-
----
-
-### 🧠 Project 3 – VaartalapGPT
-
-🔗 https://github.com/saumyajha7/Vaartalaap-GPT
-
-- An AI chatbot personalised for giving answer in more human and friendly way.
+[Explore Repository →](https://github.com/saumyaJha7/LeetLab)
 
 ---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://x.com/SaumyaJ92279765" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@saumyajha" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/jhasaumya/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="in/neha-niphade-7974602b8" height="30" width="40" /></a>
+### 2. [Meeting Scheduler — Jarvis Agent](https://github.com/saumyaJha7/Meeting-Scheduler-Jarvis-Agent)
+
+**A voice-enabled AI meeting assistant for university scheduling.**
+
+Jarvis combines a conversational voice agent with Google Calendar availability to help a Head of Department review and schedule meetings. Students can access a read-only view of the daily schedule.
+
+- Interact with a real-time voice AI agent powered by ElevenLabs.
+- Check calendar events and identify available time slots.
+- Handle meeting scheduling through conversational interactions.
+- Provide separate interfaces for the HOD and students.
+- Persist local application data using SQLite on native platforms.
+
+**Tech:** Expo, React Native, TypeScript, ElevenLabs, Google Calendar, SQLite, Express
+
+[Explore Repository →](https://github.com/saumyaJha7/Meeting-Scheduler-Jarvis-Agent)
+
+---
+
+### 3. [AI Study Buddy](https://github.com/saumyaJha7/AI__study_buddy)
+
+**An AI-powered study assistant inspired by NotebookLM.**
+
+*Status: In Progress*
+
+AI Study Buddy aims to help users learn from their own study materials instead of manually navigating lengthy documents.
+
+- Upload a PDF or provide a URL as a source.
+- Generate summaries of the provided material.
+- Create flashcards for revision.
+- Chat with an AI assistant to ask questions about the source material.
+
+The goal is to make studying more interactive by combining document-based understanding, summarization, and active recall in one application.
+
+[Explore Repository →](https://github.com/saumyaJha7/AI__study_buddy)
+
+---
+
+## Connect With Me
+
+<p>
+  <a href="mailto:saumyajha.error@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/jhasaumya/">LinkedIn</a> ·
+  <a href="https://x.com/SaumyaJ92279765">X</a>
 </p>
